@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-yellow: #FFD90F;
+  --color-blue: #1E40AF;
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+  --font-family-sans: 'Arial Black', Arial, sans-serif;
+}
